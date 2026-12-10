@@ -3,7 +3,7 @@ bazel_dep(name = "rules_scala", version = "7.4.1")
 
 # VSCode/Cursor Metals extension needs explicit declaration
 bazel_dep(name = "rules_python", version = "2.5.2")
-bazel_dep(name = "rules_java", version = "9.9.0")
+bazel_dep(name = "rules_java", version = "10.0.0")
 
 register_toolchains("//:custom_scala_toolchain")
 
