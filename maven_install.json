@@ -6,7 +6,7 @@
     "com.google.errorprone:error_prone_annotations": -1035138750,
     "com.google.guava:guava": 1943808618,
     "com.google.j2objc:j2objc-annotations": 2003271689,
-    "com.softwaremill.sttp.tapir:tapir-core_3": 1277948117,
+    "com.softwaremill.sttp.tapir:tapir-core_3": -529506346,
     "org.scala-lang:scala-library": 1230160761,
     "org.scala-lang:scala3-library_3": 1771369610,
     "repositories": -1949687017
@@ -33,8 +33,8 @@
     "com.softwaremill.sttp.shared:core_3:jar:sources": -1014974233,
     "com.softwaremill.sttp.shared:ws_3": 165721453,
     "com.softwaremill.sttp.shared:ws_3:jar:sources": -202282642,
-    "com.softwaremill.sttp.tapir:tapir-core_3": 1390902785,
-    "com.softwaremill.sttp.tapir:tapir-core_3:jar:sources": -906558480,
+    "com.softwaremill.sttp.tapir:tapir-core_3": 1061026591,
+    "com.softwaremill.sttp.tapir:tapir-core_3:jar:sources": 693766832,
     "org.checkerframework:checker-qual": -1533199059,
     "org.checkerframework:checker-qual:jar:sources": -1750922234
   },
@@ -120,10 +120,10 @@
     },
     "com.softwaremill.sttp.tapir:tapir-core_3": {
       "shasums": {
-        "jar": "fcb86f289b01191269f3856fb308f05390c3c189c3087b12a5d049908c40f7a5",
-        "sources": "eb2a36861b5765da2098ec8e34a08cf0930e288e6fd99ade7104837384d809ff"
+        "jar": "79e3feed3cbe802b08c869125390ac6ed9f8c5957ee933971fbb5bd55d8c48cf",
+        "sources": "6c2286eb178983c1774c1174434060d4ef380771fb44ca4a967878a85792c5d0"
       },
-      "version": "1.14.2"
+      "version": "1.14.3"
     },
     "org.checkerframework:checker-qual": {
       "shasums": {
