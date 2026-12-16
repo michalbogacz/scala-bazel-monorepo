@@ -6,7 +6,7 @@
     "com.google.errorprone:error_prone_annotations": -1035138750,
     "com.google.guava:guava": 1943808618,
     "com.google.j2objc:j2objc-annotations": 2003271689,
-    "com.softwaremill.sttp.tapir:tapir-core_3": 1277948117,
+    "com.softwaremill.sttp.tapir:tapir-core_3": 1958006487,
     "org.scala-lang:scala-library": 1230160761,
     "org.scala-lang:scala3-library_3": 1771369610,
     "repositories": -1949687017
@@ -25,16 +25,16 @@
     "com.google.guava:listenablefuture": 1079558157,
     "com.google.j2objc:j2objc-annotations": 248818742,
     "com.google.j2objc:j2objc-annotations:jar:sources": -378364028,
-    "com.softwaremill.magnolia1_3:magnolia_3": -2119413054,
-    "com.softwaremill.magnolia1_3:magnolia_3:jar:sources": -1885480507,
-    "com.softwaremill.sttp.model:core_3": 935188775,
-    "com.softwaremill.sttp.model:core_3:jar:sources": -533427813,
+    "com.softwaremill.magnolia1_3:magnolia_3": -110817206,
+    "com.softwaremill.magnolia1_3:magnolia_3:jar:sources": -71933800,
+    "com.softwaremill.sttp.model:core_3": -58299240,
+    "com.softwaremill.sttp.model:core_3:jar:sources": 2043200075,
     "com.softwaremill.sttp.shared:core_3": -1145567928,
     "com.softwaremill.sttp.shared:core_3:jar:sources": -1014974233,
-    "com.softwaremill.sttp.shared:ws_3": 165721453,
+    "com.softwaremill.sttp.shared:ws_3": 209592954,
     "com.softwaremill.sttp.shared:ws_3:jar:sources": -202282642,
-    "com.softwaremill.sttp.tapir:tapir-core_3": 1390902785,
-    "com.softwaremill.sttp.tapir:tapir-core_3:jar:sources": -906558480,
+    "com.softwaremill.sttp.tapir:tapir-core_3": 238361692,
+    "com.softwaremill.sttp.tapir:tapir-core_3:jar:sources": -1739782122,
     "org.checkerframework:checker-qual": -1533199059,
     "org.checkerframework:checker-qual:jar:sources": -1750922234
   },
@@ -92,17 +92,17 @@
     },
     "com.softwaremill.magnolia1_3:magnolia_3": {
       "shasums": {
-        "jar": "a1c6fa666ec88c6fc758e4260fc5acbb60524ec364f6a94a58b0ac48c78b99d6",
-        "sources": "994579c0bd51f1451012a71ac0edd9ce7eab3e8f245879bd91caa7aa0bb990ba"
+        "jar": "fb8260a4e29b27f0385efce9c830439df62179b7b560458a3e4dc16081d86ee2",
+        "sources": "e3f662d1cd3dc861090d7494ec035be6e9b4b199478bfc4a2de65a3dd687c2fe"
       },
-      "version": "1.3.24"
+      "version": "1.4.0"
     },
     "com.softwaremill.sttp.model:core_3": {
       "shasums": {
-        "jar": "ed18a9b19b499f0f95b03bcd8b5c29646db18536779c6d9b03a736c4b7db6940",
-        "sources": "9685ad4aec0cc37df8a6f892eb751e6d7933648d41ca39bb440c38802e84e404"
+        "jar": "62037cf4a8a489512d0469633954739f37fcade4b298687e2410b21357bb7b9e",
+        "sources": "5ec9bf9e0c4c2a9a45105d8fd3fbc303e8db8255ebe3ef2379e0b43d1dc700fb"
       },
-      "version": "1.9.0"
+      "version": "1.9.1"
     },
     "com.softwaremill.sttp.shared:core_3": {
       "shasums": {
@@ -120,10 +120,10 @@
     },
     "com.softwaremill.sttp.tapir:tapir-core_3": {
       "shasums": {
-        "jar": "fcb86f289b01191269f3856fb308f05390c3c189c3087b12a5d049908c40f7a5",
-        "sources": "eb2a36861b5765da2098ec8e34a08cf0930e288e6fd99ade7104837384d809ff"
+        "jar": "7f4206a0ac94ee2a350894c57361bf5f8e7f3b0804c0a021f0c27e0ba1effeef",
+        "sources": "fac45f322ab1e40c96921a4cbe3992127f6d8293e2d8edf8019051620deb7e16"
       },
-      "version": "1.14.2"
+      "version": "1.14.4"
     },
     "org.checkerframework:checker-qual": {
       "shasums": {
